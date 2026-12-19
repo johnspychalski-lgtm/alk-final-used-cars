@@ -31,6 +31,16 @@ and can we spot an offer that is too expensive?
 - No seller names, phone numbers or photos were collected.
 - File: data/used_cars_raw.csv
 
+## Problems we found in the data
+
+- Prices, mileage, engine and power are text with units ("45 900 zł", "148 000 km", "1 598 cm3", "110 KM").
+- The same engine is written in different ways (1 296, 1 298, 1 299, 1 300 cm3 are all a 1.3).
+- One offer has no power (KM).
+- Two offers were pasted twice by mistake while collecting (we replaced them; load_data() also removes duplicates).
+- A 1.3 Yaris lists 74 KM (the same engine has ~100 KM in other offers): probably a seller's mistake.
+- A 2006 Corolla has 224 KM for 41 000 zł: probably tuned, a real but unusual offer.
+- Only 2 cars run on Benzyna+LPG: we count them as petrol.
+
 ## Who did what
 - Lena: GitHub repository, README (question and hypothesis), data collection (2011–2017)
 - Janek: data collection (2004–2010, part of 2016, 2018–2026), uploading the data to GitHub
