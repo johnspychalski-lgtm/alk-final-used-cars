@@ -46,6 +46,6 @@ and can we spot an offer that is too expensive?
 ## Who did what
 - Lena: GitHub repository, README (question and hypothesis), data collection (2011–2017)
 - Janek: data collection (2004–2010, part of 2016, 2018–2026), uploading the data to GitHub
-- Zuza: to be added
+- Zuza: README (data problems, website link)
 
 Coding tasks: to be added.
