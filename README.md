@@ -44,8 +44,8 @@ and can we spot an offer that is too expensive?
 - Only 2 cars run on Benzyna+LPG: we count them as petrol.
 
 ## Who did what
-- Lena: GitHub repository, README (question and hypothesis), data collection (2011–2017)
-- Janek: data collection (2004–2010, part of 2016, 2018–2026), uploading the data to GitHub
+- Lena: GitHub repository, README (question and hypothesis), data collection (2011–2017), uploading the Keras notebook and results
+- Janek: data collection (2004–2010, part of 2016, 2018–2026), tools.py, app.py, Keras notebook, deploying the website
 - Zuza: README (data problems, website link)
 
-Coding tasks: to be added.
+We used Claude (an AI assistant) to help write the code. Every one of us can explain every line.
