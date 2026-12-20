@@ -1,0 +1,11 @@
+{
+  "metric": "MAE",
+  "lower_is_better": true,
+  "keras_score": 4563.4619,
+  "sklearn_score": 3660.5037,
+  "sklearn_model": "MLPRegressor",
+  "linear_score": 6318.5261,
+  "network": "Dense 32 relu -> Dropout 0.2 -> Dense 16 relu -> Dense 1",
+  "epochs": 500,
+  "comment": "The Keras network **beat the linear regression but not the scikit-learn MLP**. With only 90 training cars (72 after the validation split) a network has very little to learn from, and the Dropout + validation split take away even more. The validation line does not go up at the end, so the network is **not clearly overfitting**, but it stays above the training dots: the 18 validation cars are harder than the training cars."
+}
